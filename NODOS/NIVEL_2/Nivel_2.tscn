@@ -1,0 +1,438 @@
+[gd_scene load_steps=37 format=2]
+
+[ext_resource path="res://NODOS/NIVEL_2/Nivel_2.gd" type="Script" id=1]
+[ext_resource path="res://IMAGENES/FONDO/background.png" type="Texture" id=2]
+[ext_resource path="res://IMAGENES/TITULOS/nivel-2-18-8-2025.png" type="Texture" id=3]
+[ext_resource path="res://IMAGENES/TITULOS/-fuera-13-8-2025.png" type="Texture" id=4]
+[ext_resource path="res://IMAGENES/TITULOS/en-sus-marcas-13-8-2025.png" type="Texture" id=5]
+[ext_resource path="res://IMAGENES/TITULOS/listos-13-8-2025.png" type="Texture" id=6]
+[ext_resource path="res://NODOS/ESCENARIOS/ESCENARIO_HIERVA/Suelo_Hierva_AB.tscn" type="PackedScene" id=7]
+[ext_resource path="res://IMAGENES/BASE PARA JUGADOR/terrain_sand_cloud_middle.png" type="Texture" id=8]
+[ext_resource path="res://IMAGENES/BASE PARA JUGADOR/terrain_sand_cloud_right.png" type="Texture" id=9]
+[ext_resource path="res://IMAGENES/BASE PARA JUGADOR/terrain_sand_cloud_left.png" type="Texture" id=10]
+[ext_resource path="res://IMAGENES/BASE PARA JUGADOR/sign_right.png" type="Texture" id=11]
+[ext_resource path="res://IMAGENES/BASE PARA JUGADOR/grass.png" type="Texture" id=12]
+[ext_resource path="res://IMAGENES/UI/UIbg.png" type="Texture" id=13]
+[ext_resource path="res://IMAGENES/BASE PARA JUGADOR/bush.png" type="Texture" id=14]
+[ext_resource path="res://IMAGENES/UI/keyboard_w_outline.png" type="Texture" id=15]
+[ext_resource path="res://IMAGENES/UI/mouse_left.png" type="Texture" id=16]
+[ext_resource path="res://IMAGENES/UI/mouse.png" type="Texture" id=17]
+[ext_resource path="res://IMAGENES/UI/keyboard_arrows.png" type="Texture" id=18]
+[ext_resource path="res://IMAGENES/UI/keyboard_w.png" type="Texture" id=19]
+[ext_resource path="res://IMAGENES/TITULOS/mover-16-8-2025.png" type="Texture" id=20]
+[ext_resource path="res://IMAGENES/UI/keyboard_arrows_up.png" type="Texture" id=21]
+[ext_resource path="res://FUENTES/LuckiestGuy-Regular.ttf" type="DynamicFontData" id=22]
+[ext_resource path="res://SONIDOS/Joshua McLean - Mountain Trials  NO COPYRIGHT 8-bit Music.mp3" type="AudioStream" id=23]
+[ext_resource path="res://SONIDOS/jugador_muere.wav" type="AudioStream" id=24]
+[ext_resource path="res://NODOS/HUB/HUB.tscn" type="PackedScene" id=25]
+[ext_resource path="res://NODOS/ESCENARIOS/JUGADOR/Jugador.tscn" type="PackedScene" id=26]
+[ext_resource path="res://NODOS/ESCENARIOS/PUNTOS/Medallas.tscn" type="PackedScene" id=27]
+[ext_resource path="res://NODOS/ESCENARIOS/ESCENARIO_HIERVA/Montana_Hierva_AB.tscn" type="PackedScene" id=28]
+
+[sub_resource type="Animation" id=1]
+resource_name = "Animacion_Pop_Up_Nivel_1"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Sprite:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.5, 3 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 5760, 1220 ), Vector2( 1920, 1220 ), Vector2( -1920, 1220 ) ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "Animacion_Pop_Up_Ready"
+length = 6.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Sprite:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 2, 4 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 5760, 775 ), Vector2( 1920, 775 ), Vector2( -1920, 775 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Sprite2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 1, 3, 5 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 5760, 1166 ), Vector2( 1920, 1166 ), Vector2( -1920, 1166 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Sprite3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 2, 4, 6 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 5760, 1733 ), Vector2( 1920, 1733 ), Vector2( -1920, 1733 ) ]
+}
+
+[sub_resource type="RectangleShape2D" id=3]
+extents = Vector2( 2315.58, 159.821 )
+
+[sub_resource type="RectangleShape2D" id=4]
+extents = Vector2( 250, 50 )
+
+[sub_resource type="SpriteFrames" id=5]
+animations = [ {
+"frames": [ ExtResource( 19 ), ExtResource( 15 ) ],
+"loop": true,
+"name": "default",
+"speed": 1.0
+} ]
+
+[sub_resource type="DynamicFont" id=6]
+size = 100
+outline_size = 10
+outline_color = Color( 0.823529, 0.521569, 0, 1 )
+font_data = ExtResource( 22 )
+
+[sub_resource type="SpriteFrames" id=7]
+animations = [ {
+"frames": [ ExtResource( 18 ), ExtResource( 21 ) ],
+"loop": true,
+"name": "default",
+"speed": 1.0
+} ]
+
+[sub_resource type="SpriteFrames" id=8]
+animations = [ {
+"frames": [ ExtResource( 17 ), ExtResource( 16 ) ],
+"loop": true,
+"name": "default",
+"speed": 1.0
+} ]
+
+[node name="Nivel_2" type="Node2D"]
+script = ExtResource( 1 )
+Montana_Roca = ExtResource( 28 )
+Medallas = ExtResource( 27 )
+
+[node name="Control_Background" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Background_1" type="ParallaxBackground" parent="Control_Background"]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="Control_Background/Background_1"]
+position = Vector2( 105.714, 45.3057 )
+motion_mirroring = Vector2( 4000, 0 )
+
+[node name="Sprite" type="Sprite" parent="Control_Background/Background_1/ParallaxLayer"]
+position = Vector2( 1925.23, 1074.4 )
+scale = Vector2( 5, 5 )
+texture = ExtResource( 2 )
+
+[node name="Control_PopUp_Nivel" type="Control" parent="."]
+visible = false
+margin_right = 40.0
+margin_bottom = 40.0
+rect_pivot_offset = Vector2( -3500.1, -752.684 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_PopUp_Nivel"]
+position = Vector2( 5760, 1220 )
+scale = Vector2( 2, 2 )
+texture = ExtResource( 3 )
+
+[node name="AnimationPlayer_Pop_Nivel" type="AnimationPlayer" parent="Control_PopUp_Nivel"]
+anims/Animacion_Pop_Up_Nivel_1 = SubResource( 1 )
+
+[node name="Timer_Pop_Iniciar_Nivel" type="Timer" parent="Control_PopUp_Nivel"]
+wait_time = 1.5
+one_shot = true
+autostart = true
+
+[node name="Control_PopUp_Saludo" type="Control" parent="."]
+visible = false
+margin_top = 4.341
+margin_right = 40.0
+margin_bottom = 44.341
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_PopUp_Saludo"]
+position = Vector2( 5760, 775 )
+scale = Vector2( 2, 2 )
+texture = ExtResource( 5 )
+
+[node name="Sprite2" type="Sprite" parent="Control_PopUp_Saludo"]
+position = Vector2( 5760, 1166 )
+scale = Vector2( 1.5, 1.5 )
+texture = ExtResource( 6 )
+
+[node name="Sprite3" type="Sprite" parent="Control_PopUp_Saludo"]
+position = Vector2( 5760, 1733 )
+scale = Vector2( 2, 2 )
+texture = ExtResource( 4 )
+
+[node name="AnimationPlayer_Pop_Ready" type="AnimationPlayer" parent="Control_PopUp_Saludo"]
+anims/Animacion_Pop_Up_Ready = SubResource( 2 )
+
+[node name="Timer_Listos_Ready" type="Timer" parent="Control_PopUp_Saludo"]
+wait_time = 0.5
+one_shot = true
+
+[node name="Control_Suelo_Sin_Graficos" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Control_Suelo_Sin_Graficos"]
+position = Vector2( 1346.33, 16.9705 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Control_Suelo_Sin_Graficos/StaticBody2D"]
+position = Vector2( 808.313, 2305.92 )
+shape = SubResource( 3 )
+
+[node name="Control_Tiempo_Iniciar_Jugador" type="Control" parent="."]
+visible = false
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="StaticBody2D_Base_Jugador" type="StaticBody2D" parent="Control_Tiempo_Iniciar_Jugador" groups=[
+"BASE_JUGADOR",
+]]
+position = Vector2( 1116.71, 1241 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador"]
+shape = SubResource( 4 )
+
+[node name="Control_Suelo" type="Control" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador"]
+margin_top = -3.0
+margin_right = 40.0
+margin_bottom = 37.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Suelo"]
+position = Vector2( -349.766, 16.196 )
+texture = ExtResource( 10 )
+
+[node name="Sprite2" type="Sprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Suelo"]
+position = Vector2( -222.857, 15.9311 )
+texture = ExtResource( 8 )
+
+[node name="Sprite4" type="Sprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Suelo"]
+position = Vector2( -95.842, 16.196 )
+texture = ExtResource( 8 )
+
+[node name="Sprite5" type="Sprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Suelo"]
+position = Vector2( 30.216, 16.196 )
+texture = ExtResource( 8 )
+
+[node name="Sprite6" type="Sprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Suelo"]
+position = Vector2( 157.273, 16.196 )
+texture = ExtResource( 8 )
+
+[node name="Sprite3" type="Sprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Suelo"]
+position = Vector2( 285.081, 16.196 )
+texture = ExtResource( 9 )
+
+[node name="Control_Flecha" type="Control" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador"]
+margin_top = -3.0
+margin_right = 40.0
+margin_bottom = 37.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Flecha"]
+position = Vector2( 280.906, -110.846 )
+texture = ExtResource( 11 )
+
+[node name="Control_Cesped" type="Control" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador"]
+margin_top = -3.0
+margin_right = 40.0
+margin_bottom = 37.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Cesped"]
+position = Vector2( 214.393, -110.846 )
+texture = ExtResource( 12 )
+
+[node name="Sprite3" type="Sprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Cesped"]
+position = Vector2( -233.001, -110.846 )
+texture = ExtResource( 12 )
+
+[node name="Control_Arbusto" type="Control" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador"]
+margin_top = -3.0
+margin_right = 40.0
+margin_bottom = 37.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Arbusto"]
+position = Vector2( -322.69, -110.846 )
+texture = ExtResource( 14 )
+
+[node name="Control_Mensaje" type="Control" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador"]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Mensaje"]
+position = Vector2( -20.9928, -496.506 )
+scale = Vector2( 2.23865, 0.639227 )
+texture = ExtResource( 13 )
+
+[node name="Sprite2" type="Sprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Mensaje"]
+position = Vector2( -15.8656, -640.595 )
+scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 20 )
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Mensaje"]
+position = Vector2( -237.725, -498.416 )
+frames = SubResource( 5 )
+playing = true
+
+[node name="Label2" type="Label" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Mensaje"]
+margin_left = -2459.82
+margin_top = -2404.77
+margin_right = 2212.18
+margin_bottom = 1440.23
+custom_fonts/font = SubResource( 6 )
+text = "|"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="AnimatedSprite2" type="AnimatedSprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Mensaje"]
+position = Vector2( -24.182, -498.416 )
+frames = SubResource( 7 )
+frame = 1
+playing = true
+
+[node name="Label3" type="Label" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Mensaje"]
+margin_left = -2260.26
+margin_top = -2404.77
+margin_right = 2411.74
+margin_bottom = 1440.23
+custom_fonts/font = SubResource( 6 )
+text = "|"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="AnimatedSprite3" type="AnimatedSprite" parent="Control_Tiempo_Iniciar_Jugador/StaticBody2D_Base_Jugador/Control_Mensaje"]
+position = Vector2( 189.939, -498.416 )
+frames = SubResource( 8 )
+frame = 1
+playing = true
+
+[node name="Timer_Hacer_Visibble_Jugador" type="Timer" parent="Control_Tiempo_Iniciar_Jugador"]
+one_shot = true
+
+[node name="Timer_Quitar_Anuncio" type="Timer" parent="Control_Tiempo_Iniciar_Jugador"]
+wait_time = 4.0
+one_shot = true
+
+[node name="Control_Mecanias_Juego" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Timer_Juego" type="Timer" parent="Control_Mecanias_Juego"]
+
+[node name="Control_Timer_Montana_Roca" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Timer_Llamar_Montana" type="Timer" parent="Control_Timer_Montana_Roca"]
+wait_time = 13.0
+
+[node name="Control_Sonido_Jugador_Dead" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sonido_Dead" type="AudioStreamPlayer" parent="Control_Sonido_Jugador_Dead"]
+stream = ExtResource( 24 )
+
+[node name="Control_Sonido_Juego" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sonido_Juego" type="AudioStreamPlayer" parent="Control_Sonido_Juego"]
+stream = ExtResource( 23 )
+volume_db = -40.0
+
+[node name="Control_Suelo_Con_Graficos" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Suelo_Hierva_AB" parent="Control_Suelo_Con_Graficos" instance=ExtResource( 7 )]
+
+[node name="Suelo_Hierva_AB2" parent="Control_Suelo_Con_Graficos" instance=ExtResource( 7 )]
+position = Vector2( 5753.83, 1982.02 )
+
+[node name="HUB" parent="." instance=ExtResource( 25 )]
+
+[node name="Jugador" parent="." instance=ExtResource( 26 )]
+visible = false
+position = Vector2( 1111, 1080 )
+
+[connection signal="animation_finished" from="Control_PopUp_Nivel/AnimationPlayer_Pop_Nivel" to="." method="_on_AnimationPlayer_Pop_Nivel_animation_finished"]
+[connection signal="timeout" from="Control_PopUp_Nivel/Timer_Pop_Iniciar_Nivel" to="." method="_on_Timer_Pop_Iniciar_Nivel_timeout"]
+[connection signal="animation_finished" from="Control_PopUp_Saludo/AnimationPlayer_Pop_Ready" to="." method="_on_AnimationPlayer_Pop_Ready_animation_finished"]
+[connection signal="timeout" from="Control_PopUp_Saludo/Timer_Listos_Ready" to="." method="_on_Timer_Listos_Ready_timeout"]
+[connection signal="timeout" from="Control_Tiempo_Iniciar_Jugador/Timer_Hacer_Visibble_Jugador" to="." method="_on_Timer_Hacer_Visibble_Jugador_timeout"]
+[connection signal="timeout" from="Control_Tiempo_Iniciar_Jugador/Timer_Quitar_Anuncio" to="." method="_on_Timer_Quitar_Anuncio_timeout"]
+[connection signal="timeout" from="Control_Mecanias_Juego/Timer_Juego" to="." method="_on_Timer_Juego_timeout"]
+[connection signal="timeout" from="Control_Timer_Montana_Roca/Timer_Llamar_Montana" to="." method="_on_Timer_Llamar_Montana_timeout"]
+[connection signal="SENAL_RESTABLECER_VARIABLES_GLOBALES" from="HUB" to="." method="_on_HUB_SENAL_RESTABLECER_VARIABLES_GLOBALES"]
+[connection signal="SENAL_JUGADOR_GAME_OVER" from="Jugador" to="." method="_on_Jugador_SENAL_JUGADOR_GAME_OVER"]

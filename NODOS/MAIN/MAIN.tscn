@@ -1,0 +1,413 @@
+[gd_scene load_steps=25 format=2]
+
+[ext_resource path="res://IMAGENES/FONDO/fondo-abstracto-con-textura.jpg" type="Texture" id=1]
+[ext_resource path="res://IMAGENES/TITULOS/TAPPY-PLANE-13-8-2025.png" type="Texture" id=2]
+[ext_resource path="res://IMAGENES/MONTAIN/ROCA/rockDown.png" type="Texture" id=3]
+[ext_resource path="res://IMAGENES/TITULOS/las-aventuras-del-peje-lagart-13-8-2025.png" type="Texture" id=5]
+[ext_resource path="res://IMAGENES/MONTAIN/ROCA/groundDirt.png" type="Texture" id=6]
+[ext_resource path="res://IMAGENES/TITULOS/clic-para-jugar-13-8-2025.png" type="Texture" id=7]
+[ext_resource path="res://IMAGENES/TITULOS/Seleccionar-avioneta-13-8-2025.png" type="Texture" id=8]
+[ext_resource path="res://IMAGENES/Planes/SELECTOR/avion1.png" type="Texture" id=9]
+[ext_resource path="res://IMAGENES/UI/tapTick.png" type="Texture" id=11]
+[ext_resource path="res://IMAGENES/UI/tap.png" type="Texture" id=12]
+[ext_resource path="res://IMAGENES/TITULOS/aLO-BIEN-TE-VAS-A-SALIR-DE-MI-13-8-2025.png" type="Texture" id=13]
+[ext_resource path="res://IMAGENES/ICONOS/open.png" type="Texture" id=14]
+[ext_resource path="res://IMAGENES/ICONOS/exitRight.png" type="Texture" id=15]
+[ext_resource path="res://NODOS/MAIN/MAIN.gd" type="Script" id=16]
+[ext_resource path="res://FUENTES/LuckiestGuy-Regular.ttf" type="DynamicFontData" id=17]
+[ext_resource path="res://IMAGENES/ICONOS/home.png" type="Texture" id=18]
+[ext_resource path="res://IMAGENES/ICONOS/arrowLeft.png" type="Texture" id=19]
+[ext_resource path="res://IMAGENES/ICONOS/arrowRight.png" type="Texture" id=20]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0.521569, 0.521569, 0.521569, 1 )
+border_width_right = 20
+border_width_bottom = 20
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id=2]
+bg_color = Color( 0.129412, 0.588235, 0.372549, 1 )
+border_width_right = 20
+border_width_bottom = 20
+border_color = Color( 0.901961, 0.901961, 0.901961, 1 )
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id=3]
+bg_color = Color( 0.956863, 0.627451, 0.0117647, 1 )
+border_width_right = 20
+border_width_bottom = 20
+border_color = Color( 0.901961, 0.901961, 0.901961, 1 )
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="DynamicFont" id=4]
+size = 100
+outline_size = 10
+outline_color = Color( 0.823529, 0.521569, 0, 1 )
+font_data = ExtResource( 17 )
+
+[sub_resource type="SpriteFrames" id=5]
+animations = [ {
+"frames": [ ExtResource( 12 ), ExtResource( 11 ), ExtResource( 12 ), ExtResource( 11 ) ],
+"loop": true,
+"name": "default",
+"speed": 2.0
+} ]
+
+[sub_resource type="StyleBoxFlat" id=6]
+bg_color = Color( 0.870588, 0.352941, 0.352941, 1 )
+border_width_right = 20
+border_width_bottom = 20
+border_color = Color( 0.901961, 0.901961, 0.901961, 1 )
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[node name="MAIN" type="Node2D"]
+script = ExtResource( 16 )
+
+[node name="Control_Background" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Background_1" type="ParallaxBackground" parent="Control_Background"]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="Control_Background/Background_1"]
+position = Vector2( 105.714, 45.3057 )
+motion_mirroring = Vector2( 4200, 0 )
+
+[node name="Sprite" type="Sprite" parent="Control_Background/Background_1/ParallaxLayer"]
+position = Vector2( 1925.23, 1074.4 )
+scale = Vector2( 0.7, 0.4 )
+texture = ExtResource( 1 )
+
+[node name="Background_2" type="ParallaxBackground" parent="Control_Background"]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="Control_Background/Background_2"]
+motion_mirroring = Vector2( 4040, 0 )
+
+[node name="Sprite" type="Sprite" parent="Control_Background/Background_2/ParallaxLayer"]
+position = Vector2( 2029, 2009.95 )
+scale = Vector2( 5, 5 )
+texture = ExtResource( 6 )
+
+[node name="Control_Montanas" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Control_Arriba" type="Control" parent="Control_Montanas"]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Montanas/Control_Arriba"]
+position = Vector2( 128.519, 334.268 )
+scale = Vector2( 5, 5 )
+texture = ExtResource( 3 )
+
+[node name="Sprite2" type="Sprite" parent="Control_Montanas/Control_Arriba"]
+position = Vector2( 3729.38, 585.699 )
+scale = Vector2( 5, 5 )
+texture = ExtResource( 3 )
+
+[node name="Control_Titulo" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Titulo"]
+position = Vector2( 1930.79, 391.395 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 2 )
+
+[node name="Control_Subtitulos" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Subtitulos"]
+position = Vector2( 1932.07, 832.445 )
+scale = Vector2( 2, 2 )
+texture = ExtResource( 5 )
+
+[node name="Control_Personaje" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Control_Titulo" type="Control" parent="Control_Personaje"]
+margin_right = 40.0
+margin_bottom = 40.0
+
+[node name="Sprite" type="Sprite" parent="Control_Personaje/Control_Titulo"]
+position = Vector2( 751.579, 1241.53 )
+texture = ExtResource( 8 )
+
+[node name="Control_Nave" type="Control" parent="Control_Personaje"]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Button_Izq" type="Button" parent="Control_Personaje/Control_Nave"]
+margin_left = 131.987
+margin_top = 1394.35
+margin_right = 481.987
+margin_bottom = 1744.35
+custom_styles/hover = SubResource( 1 )
+custom_styles/pressed = SubResource( 2 )
+custom_styles/normal = SubResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Personaje/Control_Nave/Button_Izq"]
+position = Vector2( 168.954, 165.178 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 19 )
+
+[node name="Label" type="Label" parent="Control_Personaje/Control_Nave/Button_Izq"]
+margin_left = -1.11328
+margin_top = 372.978
+margin_right = 335.887
+margin_bottom = 473.978
+custom_fonts/font = SubResource( 4 )
+text = "Tap"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Elegir_Nave" type="TextureRect" parent="Control_Personaje/Control_Nave"]
+margin_left = 504.794
+margin_top = 1501.68
+margin_right = 592.794
+margin_bottom = 1574.68
+rect_rotation = -17.6731
+rect_scale = Vector2( 4, 4 )
+texture = ExtResource( 9 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Button_Der" type="Button" parent="Control_Personaje/Control_Nave"]
+margin_left = 950.0
+margin_top = 1397.72
+margin_right = 1300.0
+margin_bottom = 1747.72
+custom_styles/hover = SubResource( 1 )
+custom_styles/pressed = SubResource( 2 )
+custom_styles/normal = SubResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Personaje/Control_Nave/Button_Der"]
+position = Vector2( 168.954, 165.178 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 20 )
+
+[node name="Label" type="Label" parent="Control_Personaje/Control_Nave/Button_Der"]
+margin_left = -1.11328
+margin_top = 372.978
+margin_right = 335.887
+margin_bottom = 473.978
+custom_fonts/font = SubResource( 4 )
+text = "Tap"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="Control_Personaje/Control_Nave"]
+position = Vector2( 1254.18, 1881.84 )
+scale = Vector2( 3, 3 )
+frames = SubResource( 5 )
+playing = true
+
+[node name="Control_Buton_jugar" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Buton_jugar"]
+position = Vector2( 2854.1, 1217.75 )
+texture = ExtResource( 7 )
+
+[node name="Button_Jugar" type="Button" parent="Control_Buton_jugar"]
+margin_left = 2421.4
+margin_top = 1460.28
+margin_right = 2771.4
+margin_bottom = 1810.28
+custom_styles/hover = SubResource( 1 )
+custom_styles/pressed = SubResource( 2 )
+custom_styles/normal = SubResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Buton_jugar/Button_Jugar"]
+position = Vector2( 168.954, 165.178 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 14 )
+
+[node name="Label" type="Label" parent="Control_Buton_jugar/Button_Jugar"]
+margin_left = -1.11328
+margin_top = 372.978
+margin_right = 335.887
+margin_bottom = 473.978
+custom_fonts/font = SubResource( 4 )
+text = "Jugar"
+align = 1
+valign = 1
+clip_text = true
+
+[node name="Boton_Salir" type="Button" parent="Control_Buton_jugar"]
+margin_left = 2961.53
+margin_top = 1460.28
+margin_right = 3311.53
+margin_bottom = 1810.28
+custom_styles/hover = SubResource( 1 )
+custom_styles/pressed = SubResource( 2 )
+custom_styles/normal = SubResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Buton_jugar/Boton_Salir"]
+position = Vector2( 164.829, 150.271 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 15 )
+
+[node name="Label" type="Label" parent="Control_Buton_jugar/Boton_Salir"]
+margin_left = 9.81836
+margin_top = 375.5
+margin_right = 346.818
+margin_bottom = 476.5
+custom_fonts/font = SubResource( 4 )
+text = "Salir"
+align = 1
+valign = 1
+clip_text = true
+
+[node name="Control_Salir_Juego" type="Control" parent="."]
+visible = false
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Control_Subtitulo" type="Control" parent="Control_Salir_Juego"]
+margin_right = 40.0
+margin_bottom = 40.0
+
+[node name="Sprite" type="Sprite" parent="Control_Salir_Juego/Control_Subtitulo"]
+position = Vector2( 1937.71, 709.401 )
+scale = Vector2( 4, 4 )
+texture = ExtResource( 13 )
+
+[node name="Control_Boton" type="Control" parent="Control_Salir_Juego"]
+margin_left = -940.789
+margin_top = -310.033
+margin_right = -900.789
+margin_bottom = -270.033
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Button_Volver" type="Button" parent="Control_Salir_Juego/Control_Boton"]
+margin_left = 2422.4
+margin_top = 1460.28
+margin_right = 2772.4
+margin_bottom = 1810.28
+custom_styles/hover = SubResource( 1 )
+custom_styles/pressed = SubResource( 2 )
+custom_styles/normal = SubResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Salir_Juego/Control_Boton/Button_Volver"]
+position = Vector2( 168.954, 165.178 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 18 )
+
+[node name="Label" type="Label" parent="Control_Salir_Juego/Control_Boton/Button_Volver"]
+margin_left = -2.173
+margin_top = 383.512
+margin_right = 334.827
+margin_bottom = 484.512
+custom_fonts/font = SubResource( 4 )
+text = "Volver"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Boton_Confirmar" type="Button" parent="Control_Salir_Juego/Control_Boton"]
+margin_left = 2961.53
+margin_top = 1460.28
+margin_right = 3311.53
+margin_bottom = 1810.28
+custom_styles/hover = SubResource( 1 )
+custom_styles/pressed = SubResource( 2 )
+custom_styles/normal = SubResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite" type="Sprite" parent="Control_Salir_Juego/Control_Boton/Boton_Confirmar"]
+position = Vector2( 164.829, 150.271 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 15 )
+
+[node name="Label" type="Label" parent="Control_Salir_Juego/Control_Boton/Boton_Confirmar"]
+margin_left = -30.7407
+margin_top = 383.512
+margin_right = 377.259
+margin_bottom = 484.512
+custom_fonts/font = SubResource( 4 )
+text = "Si, Salir"
+align = 1
+valign = 1
+clip_text = true
+
+[connection signal="pressed" from="Control_Personaje/Control_Nave/Button_Izq" to="." method="_on_Button_Izq_pressed"]
+[connection signal="pressed" from="Control_Personaje/Control_Nave/Button_Der" to="." method="_on_Button_Der_pressed"]
+[connection signal="pressed" from="Control_Buton_jugar/Button_Jugar" to="." method="_on_Button_Jugar_pressed"]
+[connection signal="pressed" from="Control_Buton_jugar/Boton_Salir" to="." method="_on_Boton_Salir_pressed"]
+[connection signal="pressed" from="Control_Salir_Juego/Control_Boton/Button_Volver" to="." method="_on_Button_Volver_pressed"]
+[connection signal="pressed" from="Control_Salir_Juego/Control_Boton/Boton_Confirmar" to="." method="_on_Boton_Confirmar_pressed"]

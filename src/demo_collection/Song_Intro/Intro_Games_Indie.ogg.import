@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/Intro_Games_Indie.ogg-9a9c6cb0cc77fadfa9ca2faa1fbbb216.oggstr"
+
+[deps]
+
+source_file="res://src/demo_collection/Song_Intro/Intro_Games_Indie.ogg"
+dest_files=[ "res://.import/Intro_Games_Indie.ogg-9a9c6cb0cc77fadfa9ca2faa1fbbb216.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

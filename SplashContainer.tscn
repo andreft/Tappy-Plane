@@ -1,0 +1,21 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://addons/awesome_splash/core/SplashContainer.gd" type="Script" id=1]
+[ext_resource path="res://NODOS/MAIN/MAIN.tscn" type="PackedScene" id=2]
+[ext_resource path="res://src/demo_collection/circle_jump_02/splash_screen.tscn" type="PackedScene" id=3]
+[ext_resource path="res://src/demo_collection/circle_jump_01/splash_screen.tscn" type="PackedScene" id=4]
+[ext_resource path="res://src/demo_collection/twist/splash_screen.tscn" type="PackedScene" id=5]
+
+[node name="SplashContainer" type="Node2D"]
+position = Vector2( 4.72266, 7.23022 )
+script = ExtResource( 1 )
+move_to_scene = ExtResource( 2 )
+
+[node name="SplashCircleJump02" parent="." instance=ExtResource( 3 )]
+visible = false
+
+[node name="SplashTwist" parent="." instance=ExtResource( 5 )]
+visible = false
+
+[node name="SplashCircleJump01" parent="." instance=ExtResource( 4 )]
+visible = false

@@ -1,0 +1,110 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://NODOS/ESCENARIOS/ESCENARIO_NEVADA/Montana_Nevada_AB.gd" type="Script" id=1]
+[ext_resource path="res://SONIDOS/sfx_swooshing.wav" type="AudioStream" id=2]
+[ext_resource path="res://SONIDOS/jugador_golpe.wav" type="AudioStream" id=3]
+[ext_resource path="res://IMAGENES/MONTAIN/NEVADA/rockSnow.png" type="Texture" id=4]
+[ext_resource path="res://IMAGENES/MONTAIN/NEVADA/rockSnowDown.png" type="Texture" id=6]
+
+[node name="Montana_Nevada_AB" type="Area2D" groups=[
+"MONTANA",
+]]
+script = ExtResource( 1 )
+
+[node name="CollisionPolygon2D_A" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( -259.574, -52.3512, 159.952, -50.8529, 80.5418, 484.043, 55.0706, 484.043, 11.6196, 888.586, -13.8516, 887.087, -109.743, 407.629, -145.703, 376.165 )
+
+[node name="CollisionPolygon2D_B" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( -263.859, 2383.34, -146.26, 1971.75, -115.97, 1934.33, -115.97, 1934.33, -17.9709, 1442.55, 12.3196, 1444.34, 53.3009, 1850.59, 78.2461, 1855.93, 104.973, 2137.46, 131.7, 2149.93, 158.427, 2388.69 )
+
+[node name="Sprite_A" type="Sprite" parent="."]
+position = Vector2( -48, 420.762 )
+scale = Vector2( 4, 4 )
+texture = ExtResource( 6 )
+
+[node name="Sprite_B" type="Sprite" parent="."]
+position = Vector2( -48.7568, 1917.87 )
+scale = Vector2( 4, 4 )
+texture = ExtResource( 4 )
+
+[node name="Sonido_Golpe" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 3 )
+volume_db = -15.0
+
+[node name="Sonido_Efecto_Viento" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 2 )
+volume_db = -15.0
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( 320.532, -173.438, 952.886, -163.347, 714.072, 1209 )
+
+[node name="Sprite_C2" type="Sprite" parent="."]
+position = Vector2( 642.916, 549.129 )
+scale = Vector2( 6, 6 )
+texture = ExtResource( 6 )
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( 359.241, 3021.96, 682.51, 1854.6, 891.288, 3030.94 )
+
+[node name="Sprite_D2" type="Sprite" parent="."]
+position = Vector2( 629.412, 2440.52 )
+scale = Vector2( 5, 5 )
+texture = ExtResource( 4 )
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( 1219.62, -646.214, 1858.84, -626.415, 1621.26, 782.141 )
+
+[node name="Sprite_E" type="Sprite" parent="."]
+position = Vector2( 1537.71, 77.1921 )
+scale = Vector2( 6, 6 )
+texture = ExtResource( 6 )
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( 988.49, 2649.35, 1302.49, 1477.35, 1510.49, 2643.35 )
+
+[node name="Sprite_D3" type="Sprite" parent="."]
+position = Vector2( 1245.95, 2062.77 )
+scale = Vector2( 5, 5 )
+texture = ExtResource( 4 )
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( 2052.62, -534.286, 2484.62, -530.286, 2320.62, 395.714 )
+
+[node name="Sprite_C4" type="Sprite" parent="."]
+position = Vector2( 2269.67, -58.2153 )
+scale = Vector2( 4, 4 )
+texture = ExtResource( 6 )
+
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( 2798.21, -612.812, 3216.82, -607.155, 3058.42, 320.569 )
+
+[node name="Sprite_C5" type="Sprite" parent="."]
+position = Vector2( 3005.89, -126.174 )
+scale = Vector2( 4, 4 )
+texture = ExtResource( 6 )
+
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( 1598.96, 2470.17, 1983.62, 1089.9, 2221.21, 2487.14 )
+
+[node name="Sprite_D4" type="Sprite" parent="."]
+position = Vector2( 1922.49, 1789.91 )
+scale = Vector2( 6, 6 )
+texture = ExtResource( 4 )
+
+[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( 2277.78, 2277.84, 2656.79, 874.941, 2922.66, 2277.84 )
+
+[node name="Sprite_D5" type="Sprite" parent="."]
+position = Vector2( 2602.08, 1578.48 )
+scale = Vector2( 6, 6 )
+texture = ExtResource( 4 )
+
+[node name="CollisionPolygon2D9" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( 3001.86, 2334.41, 3454.4, 722.205, 3737.25, 2351.38 )
+
+[node name="Sprite_D6" type="Sprite" parent="."]
+position = Vector2( 3372.28, 1529.4 )
+scale = Vector2( 7, 7 )
+texture = ExtResource( 4 )
+
+[connection signal="body_entered" from="." to="." method="_on_Montana_Nevada_AB_body_entered"]

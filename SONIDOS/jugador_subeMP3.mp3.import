@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/jugador_subeMP3.mp3-fddfe5dfb089b94c582bf66563f1e875.mp3str"
+
+[deps]
+
+source_file="res://SONIDOS/jugador_subeMP3.mp3"
+dest_files=[ "res://.import/jugador_subeMP3.mp3-fddfe5dfb089b94c582bf66563f1e875.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

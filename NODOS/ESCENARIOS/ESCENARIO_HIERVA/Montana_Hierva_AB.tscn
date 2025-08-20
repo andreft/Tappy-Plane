@@ -1,0 +1,101 @@
+[gd_scene load_steps=11 format=2]
+
+[ext_resource path="res://SONIDOS/sfx_swooshing.wav" type="AudioStream" id=1]
+[ext_resource path="res://SONIDOS/jugador_golpe.wav" type="AudioStream" id=2]
+[ext_resource path="res://IMAGENES/MONTAIN/HIERVA/rockGrassDown.png" type="Texture" id=3]
+[ext_resource path="res://IMAGENES/MONTAIN/HIERVA/rockGrass.png" type="Texture" id=4]
+[ext_resource path="res://NODOS/ESCENARIOS/ESCENARIO_HIERVA/Montana_Hierva_AB.gd" type="Script" id=5]
+[ext_resource path="res://IMAGENES/BASE PARA JUGADOR/block_planks.png" type="Texture" id=6]
+[ext_resource path="res://IMAGENES/BASE PARA JUGADOR/hill.png" type="Texture" id=7]
+[ext_resource path="res://IMAGENES/BASE PARA JUGADOR/weight.png" type="Texture" id=8]
+[ext_resource path="res://IMAGENES/BASE PARA JUGADOR/hill_top_smile.png" type="Texture" id=9]
+[ext_resource path="res://IMAGENES/BASE PARA JUGADOR/chain.png" type="Texture" id=10]
+
+[node name="Montana_Hierva_AB" type="Area2D" groups=[
+"MONTANA",
+]]
+position = Vector2( -2500, 0 )
+script = ExtResource( 5 )
+
+[node name="CollisionPolygon2D_A" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( -259.574, -52.3512, 159.952, -50.8529, 80.5418, 484.043, 55.0706, 484.043, 11.6196, 888.586, -13.8516, 887.087, -109.743, 407.629, -145.703, 376.165 )
+
+[node name="CollisionPolygon2D_B" type="CollisionPolygon2D" parent="."]
+position = Vector2( 400, 0 )
+polygon = PoolVector2Array( -263.859, 2383.34, -146.26, 1971.75, -115.97, 1934.33, -115.97, 1934.33, -17.9709, 1442.55, 12.3196, 1444.34, 53.3009, 1850.59, 78.2461, 1855.93, 104.973, 2137.46, 131.7, 2149.93, 158.427, 2388.69 )
+
+[node name="Sprite_A" type="Sprite" parent="."]
+position = Vector2( -48, 420.762 )
+scale = Vector2( 4, 4 )
+texture = ExtResource( 3 )
+
+[node name="Sprite_B" type="Sprite" parent="."]
+position = Vector2( 352, 1917.87 )
+scale = Vector2( 4, 4 )
+texture = ExtResource( 4 )
+
+[node name="Sonido_Golpe" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 2 )
+volume_db = -15.0
+
+[node name="Sonido_Efecto_Viento" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 1 )
+volume_db = -15.0
+
+[node name="CollisionPolygon2D_CadenayCaja1" type="CollisionPolygon2D" parent="."]
+position = Vector2( 0, -1 )
+polygon = PoolVector2Array( 706.275, -17.5463, 916.175, -14.1789, 916.175, -14.1789, 916.175, 19.4949, 908.318, 52.0463, 873.522, 84.5977, 903.828, 112.659, 916.175, 173.272, 904.951, 233.885, 869.032, 278.784, 886.991, 297.866, 913.93, 341.642, 911.685, 371.948, 986.89, 380.928, 993.625, 401.132, 999.237, 497.664, 996.992, 692.972, 993.625, 731.136, 970.053, 742.36, 655.764, 736.748, 632.192, 721.034, 632.192, 408.989, 650.152, 379.805, 715.254, 371.948, 718.622, 330.417, 747.806, 286.641, 766.888, 269.804, 727.602, 239.497, 714.132, 160.925, 729.846, 109.292, 759.03, 77.8629, 718.622, 31.842 )
+
+[node name="CadenayCaja1" type="Sprite" parent="."]
+position = Vector2( 814.114, 177.555 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 10 )
+
+[node name="CadenayCaja2" type="Sprite" parent="."]
+position = Vector2( 815.933, 557.264 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 6 )
+
+[node name="CollisionPolygon2D_Mounstruo" type="CollisionPolygon2D" parent="."]
+position = Vector2( 0, -1 )
+polygon = PoolVector2Array( 1188.83, 2268.65, 1191.07, 1354.97, 1213.52, 1298.85, 1213.52, 1298.85, 1256.18, 1256.19, 1298.83, 1229.25, 1350.46, 1218.03, 1413.32, 1220.27, 1478.42, 1260.68, 1509.85, 1289.87, 1536.79, 1339.26, 1545.77, 1390.89, 1545.77, 1565.99, 1550.26, 2264.16 )
+
+[node name="Mounstruo1" type="Sprite" parent="."]
+position = Vector2( 1372.55, 2084.73 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 7 )
+
+[node name="Mounstruo2" type="Sprite" parent="."]
+position = Vector2( 1372.37, 1757.15 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 7 )
+
+[node name="Mounstruo3" type="Sprite" parent="."]
+position = Vector2( 1372.36, 1395.43 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 9 )
+
+[node name="CollisionPolygon2D_CadenayPesa" type="CollisionPolygon2D" parent="."]
+position = Vector2( 0, -1 )
+polygon = PoolVector2Array( 1716.61, -13.4493, 1928.75, -3.34717, 1923.14, 32.5716, 1909.67, 58.3882, 1884.98, 79.715, 1883.85, 97.6744, 1900.69, 104.409, 1916.41, 136.961, 1926.51, 186.349, 1922.02, 223.39, 1910.79, 250.329, 1882.73, 273.901, 1886.1, 290.738, 1910.79, 309.82, 1922.02, 337.881, 1919.77, 367.065, 1936.61, 380.535, 1956.81, 408.596, 1986, 557.884, 2001.71, 630.844, 1996.1, 643.191, 1971.41, 669.008, 1680.69, 670.13, 1651.5, 648.803, 1652.63, 612.885, 1694.16, 399.617, 1723.34, 376.045, 1724.46, 332.269, 1743.55, 305.33, 1769.36, 280.636, 1735.69, 243.594, 1721.1, 186.349, 1728.95, 139.206, 1744.67, 113.389, 1762.63, 90.9396, 1751.4, 68.4904, 1722.22, 33.6941 )
+
+[node name="CadenayPesa1" type="Sprite" parent="."]
+position = Vector2( 1824.82, 182.917 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 10 )
+
+[node name="CadenayPesa2" type="Sprite" parent="."]
+position = Vector2( 1826.15, 486.909 )
+scale = Vector2( 3, 3 )
+texture = ExtResource( 8 )
+
+[node name="CollisionPolygon2D_C" type="CollisionPolygon2D" parent="."]
+position = Vector2( 0, -1 )
+polygon = PoolVector2Array( 1943.49, 2249.51, 2081.22, 1736.73, 2132.08, 1696.48, 2252.86, 1088.34, 2280.4, 1096.82, 2318.54, 1569.34, 2354.56, 1596.89, 2396.94, 1954.98, 2426.61, 1978.29, 2460.51, 2243.16 )
+
+[node name="Sprite_C" type="Sprite" parent="."]
+position = Vector2( 2206.21, 1667.05 )
+scale = Vector2( 5, 5 )
+texture = ExtResource( 4 )
+
+[connection signal="body_entered" from="." to="." method="_on_Montana_Hierva_AB_body_entered"]

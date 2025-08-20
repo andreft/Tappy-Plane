@@ -1,0 +1,34 @@
+[remap]
+
+importer="texture"
+type="StreamTexture"
+path="res://.import/las-aventuras-del-peje-lagart-13-8-2025.png-a033db6d704172b10a90a33ad4690570.stex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://IMAGENES/TITULOS/las-aventuras-del-peje-lagart-13-8-2025.png"
+dest_files=[ "res://.import/las-aventuras-del-peje-lagart-13-8-2025.png-a033db6d704172b10a90a33ad4690570.stex" ]
+
+[params]
+
+compress/mode=0
+compress/lossy_quality=0.7
+compress/hdr_mode=0
+compress/bptc_ldr=0
+compress/normal_map=0
+flags/repeat=0
+flags/filter=true
+flags/mipmaps=false
+flags/anisotropic=false
+flags/srgb=2
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/HDR_as_SRGB=false
+process/invert_color=false
+stream=false
+size_limit=0
+detect_3d=true
+svg/scale=1.0

@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/jugador_golpe.wav-6e0f8490391e8993ef118b8a7be9a1ac.sample"
+
+[deps]
+
+source_file="res://SONIDOS/jugador_golpe.wav"
+dest_files=[ "res://.import/jugador_golpe.wav-6e0f8490391e8993ef118b8a7be9a1ac.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop=false
+compress/mode=0

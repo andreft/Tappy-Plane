@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/Joshua McLean - Mountain Trials  NO COPYRIGHT 8-bit Music.mp3-2dd1cdfc7c388514ad3a6d0faaaf282c.mp3str"
+
+[deps]
+
+source_file="res://SONIDOS/Joshua McLean - Mountain Trials  NO COPYRIGHT 8-bit Music.mp3"
+dest_files=[ "res://.import/Joshua McLean - Mountain Trials  NO COPYRIGHT 8-bit Music.mp3-2dd1cdfc7c388514ad3a6d0faaaf282c.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

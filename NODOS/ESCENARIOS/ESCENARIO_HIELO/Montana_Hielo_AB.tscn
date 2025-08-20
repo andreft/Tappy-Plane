@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://SONIDOS/sfx_swooshing.wav" type="AudioStream" id=1]
+[ext_resource path="res://SONIDOS/jugador_golpe.wav" type="AudioStream" id=2]
+[ext_resource path="res://IMAGENES/MONTAIN/HIELO/rockIce.png" type="Texture" id=3]
+[ext_resource path="res://IMAGENES/MONTAIN/HIELO/rockIceDown.png" type="Texture" id=4]
+[ext_resource path="res://NODOS/ESCENARIOS/ESCENARIO_HIELO/Montana_Hielo_AB.gd" type="Script" id=5]
+
+[node name="Montana_Hielo_AB" type="Area2D" groups=[
+"MONTANA",
+]]
+script = ExtResource( 5 )
+
+[node name="CollisionPolygon2D_A" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( -259.574, -52.3512, 159.952, -50.8529, 80.5418, 484.043, 55.0706, 484.043, 11.6196, 888.586, -13.8516, 887.087, -109.743, 407.629, -145.703, 376.165 )
+
+[node name="CollisionPolygon2D_B" type="CollisionPolygon2D" parent="."]
+polygon = PoolVector2Array( -263.859, 2383.34, -146.26, 1971.75, -115.97, 1934.33, -115.97, 1934.33, -17.9709, 1442.55, 12.3196, 1444.34, 53.3009, 1850.59, 78.2461, 1855.93, 104.973, 2137.46, 131.7, 2149.93, 158.427, 2388.69 )
+
+[node name="Sprite_A" type="Sprite" parent="."]
+position = Vector2( -48, 420.762 )
+scale = Vector2( 4, 4 )
+texture = ExtResource( 4 )
+
+[node name="Sprite_B" type="Sprite" parent="."]
+position = Vector2( -48.7568, 1917.87 )
+scale = Vector2( 4, 4 )
+texture = ExtResource( 3 )
+
+[node name="Sonido_Golpe" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 2 )
+volume_db = -15.0
+
+[node name="Sonido_Efecto_Viento" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 1 )
+volume_db = -15.0
+
+[connection signal="body_entered" from="." to="." method="_on_Montana_Hielo_AB_body_entered"]

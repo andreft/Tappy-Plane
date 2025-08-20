@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/jugador_muere.wav-c7837ecc58927e6335bed82b1b5f6344.sample"
+
+[deps]
+
+source_file="res://SONIDOS/jugador_muere.wav"
+dest_files=[ "res://.import/jugador_muere.wav-c7837ecc58927e6335bed82b1b5f6344.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop=false
+compress/mode=0
